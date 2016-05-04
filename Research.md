@@ -1,0 +1,1 @@
+ - Require research to be documented and reproducible.  Similar to Johns Hopkins class on [reproducible research](https://www.coursera.org/learn/reproducible-research). 
