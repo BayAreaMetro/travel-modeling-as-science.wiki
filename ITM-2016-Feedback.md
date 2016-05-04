@@ -1,6 +1,6 @@
 ## Group 1
 
-Suggested Changes to Mission
+**Mission**
  - Change industry to community
  - Change modernization to improvement
  - Put "public good" before stakeholder needs
@@ -26,4 +26,17 @@ A set of tools that are built on solidification of research that are demonstrabl
 
 **Goals**
 No goals. 
+
+## Group 3
+
+**Mission**
+Facilitate improved and defensible methods and tools to assess outcomes of transportation policies and investments, and provide education and guidance on their use and application
+
+**Vision**
+Be a trusted source for identifying appropriate tools that provide the necessary and relevant information for decision-making.
+
+**Objectives**
+ - Fund research that is motivated by MPO needs rather than academic objectives.
+ - Serve as a clearinghouse of information and tools/analysis needs for practitioners.
+
 
