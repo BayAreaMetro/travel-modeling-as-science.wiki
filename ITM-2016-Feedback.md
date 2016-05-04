@@ -1,14 +1,29 @@
-Group 1
+## Group 1
 
 Suggested Changes to Mission
  - Change industry to community
  - Change modernization to improvement
  - Put "public good" before stakeholder needs
 
-Suggestions for Vision
+**Vision**
  - Being the definitive source for what works and what doesn't.
 
-Goals
+**Goals**
  - Identify executive leaders who can be a part of the foundation (stakeholders)
  - Contextualize and objectively critique research that is out there (without being too negative).  Need to figure out what is working and we should continue with.
- - Study and interview hurricane forecasting community about how they got where they are today.
+ - Study and interview hurricane forecasting community about how they got where they are.
+
+## Group 2
+
+**Suggested Mission**
+Enable improved land use and transportation decision-making, by supporting the improvement and effective use of travel analysis and forecasting for the public benefit.
+
+Context:
+The mission isn't about "the industry".  Our mission is about decision-making. 
+
+**Vision**
+A set of tools that are built on solidification of research that are demonstrably valuable, credible, open, optimized, tractable, easy to use, and manageable.
+
+**Goals**
+No goals. 
+
