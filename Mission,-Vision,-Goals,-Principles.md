@@ -28,7 +28,7 @@ Teach core competencies and next generation travel analysis skills to researcher
 Convene leading academics and practitioners to guide the Foundation’s efforts.
 
 ## Principles
-The Foundation is guided by the following principals:
+The Foundation is guided by the following principles:
 * Respectful, honest, technical-based interaction;
 * Collegial and collaborative;
 * Driven by usefulness;
